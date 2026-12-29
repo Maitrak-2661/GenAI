@@ -1,0 +1,399 @@
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.386305 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.491892 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:openai._base_client:Retrying request in 0.456623 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.901687 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.394800 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.801304 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.469064 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.791896 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.377631 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.945038 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.420248 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.854164 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.412185 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.750556 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+INFO:openai._base_client:Retrying request in 0.491236 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.920532 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.422985 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.896940 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.471632 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.807614 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.472301 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.992714 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.400711 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.957294 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.468616 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.927558 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.483979 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.914273 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.484602 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.935927 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.461337 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.805863 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.383100 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.876122 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.476064 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.762689 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.480533 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.800022 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.386901 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.809356 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.375749 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.815963 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.451985 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.819397 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.476312 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.938591 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.454533 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.853535 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.438243 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.752732 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.431997 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.835786 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.481817 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.910810 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.496673 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.774108 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.447054 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.873289 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.392087 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.766277 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.485281 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.862303 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.379515 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.931629 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.454640 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.859377 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.445998 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.783835 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.484085 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.779560 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.479095 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.853408 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.428352 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.974188 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.440451 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.949524 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.466955 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.954602 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.478245 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.988922 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+WARNING:root:image attempt 1 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 2 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 3 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+WARNING:root:image attempt 1 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 2 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 3 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.384371 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.859588 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+WARNING:root:image attempt 1 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 2 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 3 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+ERROR:root:scene 1: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 1 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 2 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 3 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+ERROR:root:scene 2: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 1 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 2 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+WARNING:root:image attempt 3 failed: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+ERROR:root:scene 3: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts/paste_account_id_here/ai/run/@cf/black-forest-labs/flux-1-schnell
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.460200 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.768959 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.422203 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.768289 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.401495 seconds (retry 1 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:openai._base_client:Retrying request in 0.993805 seconds (retry 2 of 2)
+INFO:httpx2:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"

@@ -1,0 +1,11 @@
+streamlit>=1.37
+openai>=1.40
+google-genai>=1.0
+pydantic>=2.6
+python-dotenv
+tiktoken
+requests
+pandas
+pillow
+matplotlib
+jupyter

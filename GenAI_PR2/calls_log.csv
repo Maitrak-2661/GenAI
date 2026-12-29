@@ -1,0 +1,168 @@
+time,provider,model,input_tokens,output_tokens,latency_s,cost_usd,success,retries,error
+2026-12-29T16:14:32,gemini,gemini-3.8-flash,10,495,18.62,0.00186375,True,0,
+2026-12-29T16:14:38,groq,openai/gpt-oss-120b,0,0,0.4,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:16:25,gemini,gemini-3.8-flash,10,608,20.26,0.0022875,True,0,
+2026-12-29T16:16:32,groq,openai/gpt-oss-120b,0,0,0.4,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:20:27,gemini,gemini-3.8-flash,0,0,97.53,0.0,False,0,Error code: 503
+2026-12-29T16:20:28,groq,openai/gpt-oss-120b,0,0,0.27,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:20:33,groq,openai/gpt-oss-120b,0,0,0.26,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:21:41,groq,openai/gpt-oss-120b,0,0,0.24,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:22:35,groq,openai/gpt-oss-120b,0,0,1.32,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:23:52,groq,openai/gpt-oss-120b,0,0,0.27,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:24:31,gemini,gemini-3.8-flash,3,9,26.9,3.6e-05,True,0,
+2026-12-29T16:24:31,groq,openai/gpt-oss-120b,0,0,0.25,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:24:31,groq,openai/gpt-oss-120b,0,0,0.35,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:28:17,groq,openai/gpt-oss-120b,0,0,0.29,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:28:34,groq,openai/gpt-oss-120b,0,0,0.24,0.0,False,0,Error code: 401 - Invalid API Key
+2026-12-29T16:28:52,gemini,gemini-3.8-flash,0,0,15.96,0.0,False,0,Error code: 503
+2026-12-29T16:28:52,groq,openai/gpt-oss-120b,73,43,0.48,3.675e-05,True,0,
+2026-12-29T16:28:53,groq,openai/gpt-oss-120b,77,61,0.68,4.815e-05,True,0,
+2026-12-29T16:28:54,groq,openai/gpt-oss-120b,76,86,0.82,6.3e-05,True,0,
+2026-12-29T16:28:54,groq,openai/gpt-oss-120b,96,43,0.61,4.02e-05,True,0,
+2026-12-29T16:28:55,groq,openai/gpt-oss-120b,81,86,0.75,6.375e-05,True,0,
+2026-12-29T16:29:02,groq,openai/gpt-oss-120b,138,62,0.67,5.789999999999999e-05,True,0,
+2026-12-29T16:29:08,groq,openai/gpt-oss-120b,195,64,0.85,6.765e-05,True,0,
+2026-12-29T16:29:15,groq,openai/gpt-oss-120b,254,65,0.84,7.709999999999999e-05,True,0,
+2026-12-29T16:29:22,groq,openai/gpt-oss-120b,314,73,0.7,9.09e-05,True,0,
+2026-12-29T16:29:29,groq,openai/gpt-oss-120b,381,83,0.71,0.00010694999999999998,True,0,
+2026-12-29T16:29:36,groq,openai/gpt-oss-120b,453,96,0.75,0.00012555,True,0,
+2026-12-29T16:29:42,groq,openai/gpt-oss-120b,518,96,0.94,0.0001353,True,0,
+2026-12-29T16:29:49,groq,openai/gpt-oss-120b,81,94,0.71,6.855e-05,True,0,
+2026-12-29T16:29:56,groq,openai/gpt-oss-120b,140,74,0.71,6.54e-05,True,0,
+2026-12-29T16:30:03,groq,openai/gpt-oss-120b,209,61,0.72,6.795e-05,True,0,
+2026-12-29T16:30:09,groq,openai/gpt-oss-120b,210,82,0.56,8.069999999999998e-05,True,0,
+2026-12-29T16:30:16,groq,openai/gpt-oss-120b,216,70,0.64,7.44e-05,True,0,
+2026-12-29T16:30:23,groq,openai/gpt-oss-120b,215,66,0.66,7.185e-05,True,0,
+2026-12-29T16:30:29,groq,openai/gpt-oss-120b,204,71,0.56,7.32e-05,True,0,
+2026-12-29T16:30:36,groq,openai/gpt-oss-120b,213,94,0.64,8.834999999999999e-05,True,0,
+2026-12-29T16:31:21,gemini,gemini-3.8-flash,0,0,39.08,0.0,False,0,Error code: 503
+2026-12-29T16:51:33,gemini,gemini-3.8-flash,0,0,187.6,0.0,False,0,Error code: 503
+2026-12-29T16:52:04,gemini,gemini-3.8-flash,0,0,21.51,0.0,False,0,Error code: 503
+2026-12-29T16:52:40,gemini,gemini-3.8-flash,0,0,16.08,0.0,False,0,Error code: 429
+2026-12-29T16:53:20,gemini,gemini-3.8-flash,0,0,9.89,0.0,False,0,Error code: 429
+2026-12-29T16:54:08,gemini,gemini-3.8-flash,0,0,2.26,0.0,False,0,Error code: 429
+2026-12-29T16:54:21,gemini,gemini-3.8-flash,0,0,2.19,0.0,False,0,Error code: 429
+2026-12-29T16:54:43,gemini,gemini-3.8-flash,0,0,2.55,0.0,False,0,Error code: 429
+2026-12-29T16:55:15,gemini,gemini-3.8-flash,0,0,2.26,0.0,False,0,Error code: 429
+2026-12-29T16:56:04,gemini,gemini-3.8-flash,0,0,2.34,0.0,False,0,Error code: 429
+2026-12-29T16:56:16,gemini,gemini-3.8-flash,0,0,2.3,0.0,False,0,Error code: 429
+2026-12-29T16:56:38,gemini,gemini-3.8-flash,0,0,2.34,0.0,False,0,Error code: 429
+2026-12-29T16:57:18,gemini,gemini-3.8-flash,0,0,2.14,0.0,False,0,Error code: 429
+2026-12-29T16:57:26,gemini,gemini-3.8-flash,0,0,1.86,0.0,False,0,Error code: 429
+2026-12-29T16:57:34,gemini,gemini-3.8-flash,0,0,1.98,0.0,False,0,Error code: 429
+2026-12-29T16:57:42,gemini,gemini-3.8-flash,0,0,1.95,0.0,False,0,Error code: 429
+2026-12-29T16:57:50,gemini,gemini-3.8-flash,0,0,1.85,0.0,False,0,Error code: 429
+2026-12-29T16:57:58,gemini,gemini-3.8-flash,0,0,1.81,0.0,False,0,Error code: 429
+2026-12-29T16:58:06,gemini,gemini-3.8-flash,0,0,1.91,0.0,False,0,Error code: 429
+2026-12-29T16:58:14,gemini,gemini-3.8-flash,0,0,2.08,0.0,False,0,Error code: 429
+2026-12-29T16:58:22,gemini,gemini-3.8-flash,0,0,2.09,0.0,False,0,Error code: 429
+2026-12-29T16:58:30,gemini,gemini-3.8-flash,0,0,1.82,0.0,False,0,Error code: 429
+2026-12-29T16:58:38,gemini,gemini-3.8-flash,0,0,2.13,0.0,False,0,Error code: 429
+2026-12-29T16:58:46,gemini,gemini-3.8-flash,0,0,1.9,0.0,False,0,Error code: 429
+2026-12-29T16:58:54,gemini,gemini-3.8-flash,0,0,1.96,0.0,False,0,Error code: 429
+2026-12-29T16:59:02,gemini,gemini-3.8-flash,0,0,1.86,0.0,False,0,Error code: 429
+2026-12-29T16:59:09,gemini,gemini-3.8-flash,0,0,1.92,0.0,False,0,Error code: 429
+2026-12-29T16:59:18,gemini,gemini-3.8-flash,0,0,2.69,0.0,False,0,Error code: 429
+2026-12-29T16:59:26,gemini,gemini-3.8-flash,0,0,1.9,0.0,False,0,Error code: 429
+2026-12-29T16:59:34,gemini,gemini-3.8-flash,0,0,2.06,0.0,False,0,Error code: 429
+2026-12-29T16:59:42,gemini,gemini-3.8-flash,0,0,1.81,0.0,False,0,Error code: 429
+2026-12-29T16:59:50,gemini,gemini-3.8-flash,0,0,1.87,0.0,False,0,Error code: 429
+2026-12-29T17:02:25,groq,openai/gpt-oss-120b,110,195,0.89,0.0001335,True,0,
+2026-12-29T17:02:32,groq,openai/gpt-oss-120b,110,266,0.92,0.0001761,True,0,
+2026-12-29T17:02:39,groq,openai/gpt-oss-120b,110,237,0.9,0.00015869999999999998,True,0,
+2026-12-29T17:02:45,groq,openai/gpt-oss-120b,110,253,0.64,0.00016829999999999997,True,0,
+2026-12-29T17:02:52,groq,openai/gpt-oss-120b,110,303,0.91,0.0001983,True,0,
+2026-12-29T17:02:59,groq,openai/gpt-oss-120b,110,253,0.98,0.00016829999999999997,True,0,
+2026-12-29T17:03:06,groq,openai/gpt-oss-120b,110,187,1.01,0.00012869999999999998,True,0,
+2026-12-29T17:03:13,groq,openai/gpt-oss-120b,110,238,0.98,0.0001593,True,0,
+2026-12-29T17:03:20,groq,openai/gpt-oss-120b,110,351,0.83,0.0002271,True,0,
+2026-12-29T17:03:27,groq,openai/gpt-oss-120b,110,173,0.86,0.0001203,True,0,
+2026-12-29T17:03:34,groq,openai/gpt-oss-120b,110,308,1.01,0.0002013,True,0,
+2026-12-29T17:03:41,groq,openai/gpt-oss-120b,110,216,0.7,0.0001461,True,0,
+2026-12-29T17:03:48,groq,openai/gpt-oss-120b,110,223,0.86,0.0001503,True,0,
+2026-12-29T17:03:55,groq,openai/gpt-oss-120b,110,209,1.67,0.00014189999999999998,True,0,
+2026-12-29T17:04:02,groq,openai/gpt-oss-120b,110,271,0.91,0.0001791,True,0,
+2026-12-29T17:04:09,groq,openai/gpt-oss-120b,110,253,1.03,0.00016829999999999997,True,0,
+2026-12-29T17:04:16,groq,openai/gpt-oss-120b,110,259,0.88,0.0001719,True,0,
+2026-12-29T17:04:23,groq,openai/gpt-oss-120b,110,170,0.82,0.0001185,True,0,
+2026-12-29T17:04:30,groq,openai/gpt-oss-120b,110,228,0.76,0.00015329999999999999,True,0,
+2026-12-29T17:04:36,groq,openai/gpt-oss-120b,110,280,0.72,0.0001845,True,0,
+2026-12-29T17:04:43,groq,openai/gpt-oss-120b,134,188,0.77,0.0001329,True,0,
+2026-12-29T17:04:50,groq,openai/gpt-oss-120b,134,253,0.77,0.00017189999999999998,True,0,
+2026-12-29T17:04:57,groq,openai/gpt-oss-120b,134,172,0.97,0.0001233,True,0,
+2026-12-29T17:05:04,groq,openai/gpt-oss-120b,134,294,1.13,0.0001965,True,0,
+2026-12-29T17:05:11,groq,openai/gpt-oss-120b,134,238,0.74,0.00016289999999999998,True,0,
+2026-12-29T17:05:18,groq,openai/gpt-oss-120b,134,285,0.98,0.00019109999999999998,True,0,
+2026-12-29T17:05:25,groq,openai/gpt-oss-120b,134,217,0.99,0.0001503,True,0,
+2026-12-29T17:05:32,groq,openai/gpt-oss-120b,134,239,0.75,0.0001635,True,0,
+2026-12-29T17:05:38,groq,openai/gpt-oss-120b,134,308,0.94,0.00020489999999999997,True,0,
+2026-12-29T17:05:46,groq,openai/gpt-oss-120b,134,307,1.08,0.00020429999999999998,True,0,
+2026-12-29T17:06:01,groq,openai/gpt-oss-120b,248,283,1.13,0.00020699999999999996,True,0,
+2026-12-29T17:06:08,groq,openai/gpt-oss-120b,248,192,0.93,0.00015239999999999996,True,0,
+2026-12-29T17:06:15,groq,openai/gpt-oss-120b,248,247,0.78,0.00018539999999999998,True,0,
+2026-12-29T17:06:22,groq,openai/gpt-oss-120b,248,249,0.82,0.00018659999999999998,True,0,
+2026-12-29T17:06:29,groq,openai/gpt-oss-120b,248,186,0.83,0.00014879999999999998,True,0,
+2026-12-29T17:06:36,groq,openai/gpt-oss-120b,248,246,1.25,0.0001848,True,0,
+2026-12-29T17:06:43,groq,openai/gpt-oss-120b,248,142,0.86,0.0001224,True,0,
+2026-12-29T17:06:50,groq,openai/gpt-oss-120b,248,260,0.83,0.00019319999999999998,True,0,
+2026-12-29T17:06:57,groq,openai/gpt-oss-120b,248,258,0.85,0.00019199999999999998,True,0,
+2026-12-29T17:07:03,groq,openai/gpt-oss-120b,248,241,0.74,0.00018179999999999997,True,0,
+2026-12-29T17:07:10,groq,openai/gpt-oss-120b,248,193,0.78,0.000153,True,0,
+2026-12-29T17:07:17,groq,openai/gpt-oss-120b,248,262,0.8,0.00019439999999999998,True,0,
+2026-12-29T17:07:24,groq,openai/gpt-oss-120b,248,262,0.96,0.00019439999999999998,True,0,
+2026-12-29T17:07:31,groq,openai/gpt-oss-120b,248,291,0.94,0.00021179999999999997,True,0,
+2026-12-29T17:07:38,groq,openai/gpt-oss-120b,248,127,0.74,0.0001134,True,0,
+2026-12-29T17:07:45,groq,openai/gpt-oss-120b,248,151,1.22,0.0001278,True,0,
+2026-12-29T17:07:52,groq,openai/gpt-oss-120b,248,184,0.78,0.00014759999999999998,True,0,
+2026-12-29T17:07:59,groq,openai/gpt-oss-120b,248,137,0.87,0.0001194,True,0,
+2026-12-29T17:08:05,groq,openai/gpt-oss-120b,248,258,0.94,0.00019199999999999998,True,0,
+2026-12-29T17:08:13,groq,openai/gpt-oss-120b,248,267,2.0,0.00019739999999999997,True,0,
+2026-12-29T17:08:34,gemini,gemini-3.8-flash,0,0,1.97,0.0,False,0,Error code: 429
+2026-12-29T17:09:43,groq,openai/gpt-oss-120b,373,413,1.16,0.00030375,True,0,
+2026-12-29T17:09:59,groq,openai/gpt-oss-120b,373,540,1.17,0.00037995,True,0,
+2026-12-29T17:10:16,groq,openai/gpt-oss-120b,373,469,1.45,0.00033735,True,0,
+2026-12-29T17:10:32,groq,openai/gpt-oss-120b,374,431,1.2,0.0003147,True,0,
+2026-12-29T17:10:48,groq,openai/gpt-oss-120b,373,565,1.17,0.00039495,True,0,
+2026-12-29T17:11:04,groq,openai/gpt-oss-120b,373,395,1.27,0.00029295,True,0,
+2026-12-29T17:11:25,groq,openai/gpt-oss-120b,242,169,1.27,0.00013769999999999999,True,0,
+2026-12-29T17:11:33,groq,openai/gpt-oss-120b,243,151,1.67,0.00012704999999999997,True,0,
+2026-12-29T17:11:40,groq,openai/gpt-oss-120b,238,155,0.77,0.00012869999999999998,True,0,
+2026-12-29T17:11:46,groq,openai/gpt-oss-120b,245,186,0.68,0.00014835,True,0,
+2026-12-29T17:11:53,groq,openai/gpt-oss-120b,253,233,0.66,0.00017774999999999998,True,0,
+2026-12-29T17:12:00,groq,openai/gpt-oss-120b,242,164,0.77,0.0001347,True,0,
+2026-12-29T17:12:07,groq,openai/gpt-oss-120b,240,206,0.76,0.0001596,True,0,
+2026-12-29T17:12:14,groq,openai/gpt-oss-120b,244,211,1.02,0.00016319999999999998,True,0,
+2026-12-29T17:12:21,groq,openai/gpt-oss-120b,246,160,0.96,0.0001329,True,0,
+2026-12-29T17:12:27,groq,openai/gpt-oss-120b,243,158,0.96,0.00013125,True,0,
+2026-12-29T17:13:09,gemini,gemini-3.8-flash,0,0,2.35,0.0,False,0,Error code: 429
+2026-12-29T17:13:53,groq,openai/gpt-oss-120b,87,71,0.6,5.565e-05,True,0,
+2026-12-29T17:14:03,groq,openai/gpt-oss-120b,91,84,0.5,6.405e-05,True,0,
+2026-12-29T17:14:14,groq,openai/gpt-oss-120b,93,62,0.85,5.114999999999999e-05,True,0,
+2026-12-29T17:14:25,groq,openai/gpt-oss-120b,88,89,0.64,6.659999999999999e-05,True,0,
+2026-12-29T17:14:35,groq,openai/gpt-oss-120b,95,97,0.68,7.244999999999999e-05,True,0,
+2026-12-29T17:14:46,groq,openai/gpt-oss-120b,102,85,0.61,6.63e-05,True,0,
+2026-12-29T17:14:57,groq,openai/gpt-oss-120b,88,164,0.89,0.00011159999999999999,True,0,
+2026-12-29T17:15:08,groq,openai/gpt-oss-120b,92,180,0.83,0.00012179999999999999,True,0,
+2026-12-29T17:15:18,groq,openai/gpt-oss-120b,94,108,0.73,7.89e-05,True,0,
+2026-12-29T17:15:29,groq,openai/gpt-oss-120b,87,74,0.76,5.7449999999999994e-05,True,0,
+2026-12-29T17:15:40,groq,openai/gpt-oss-120b,89,97,0.85,7.154999999999999e-05,True,0,
+2026-12-29T17:15:51,groq,openai/gpt-oss-120b,89,45,0.43,4.035e-05,True,0,
+2026-12-29T17:16:01,groq,openai/gpt-oss-120b,86,130,0.75,9.09e-05,True,0,
+2026-12-29T17:16:12,groq,openai/gpt-oss-120b,92,80,0.67,6.18e-05,True,0,
+2026-12-29T17:16:22,groq,openai/gpt-oss-120b,96,75,0.52,5.94e-05,True,0,
+2026-12-29T17:17:14,gemini,gemini-3.8-flash,0,0,2.51,0.0,False,0,Error code: 429
+2026-12-29T17:17:19,gemini,gemini-3.8-flash,0,0,2.07,0.0,False,0,Error code: 429
+2026-12-29T17:17:32,gemini,gemini-3.8-flash,0,0,2.28,0.0,False,0,Error code: 429
+2026-12-29T17:17:41,groq,openai/gpt-oss-120b,370,495,1.39,0.0003525,True,0,
+2026-12-29T17:18:10,groq,openai/gpt-oss-120b,0,0,0.29,0.0,False,0,"Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01maeq3pfce2sbeaz8jdty12fq` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested"
+2026-12-29T17:18:14,groq,openai/gpt-oss-120b,0,0,0.28,0.0,False,0,"Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01maeq3pfce2sbeaz8jdty12fq` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested"
+2026-12-29T17:19:48,groq,openai/gpt-oss-120b,0,0,0.28,0.0,False,0,"Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01maeq3pfce2sbeaz8jdty12fq` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested"
+2026-12-29T17:20:15,groq,openai/gpt-oss-120b,0,0,0.23,0.0,False,0,"Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01maeq3pfce2sbeaz8jdty12fq` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested"
+2026-12-29T17:20:17,groq,openai/gpt-oss-120b,0,0,0.24,0.0,False,0,"Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01maeq3pfce2sbeaz8jdty12fq` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested"
+2026-12-29T17:20:54,groq,openai/gpt-oss-120b,0,0,0.25,0.0,False,0,"Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01maeq3pfce2sbeaz8jdty12fq` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested"
+2026-12-29T17:21:17,groq,openai/gpt-oss-20b,209,394,0.97,,True,0,
+2026-12-29T17:22:37,gemini,gemini-3.8-flash,0,0,2.07,0.0,False,0,Error code: 429
+2026-12-29T17:23:07,groq,openai/gpt-oss-20b,351,558,1.14,,True,0,
+2026-12-29T17:23:40,gemini,gemini-3.8-flash,0,0,3.11,0.0,False,0,Error code: 429
+2026-12-29T17:23:49,gemini,gemini-3.8-flash,0,0,2.24,0.0,False,0,Error code: 429
+2026-12-29T17:23:57,gemini,gemini-3.8-flash,0,0,2.77,0.0,False,0,Error code: 429

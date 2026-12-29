@@ -1,0 +1,28 @@
+{
+  "story": {
+    "title": "The Little Green Tree-Planting Robot",
+    "character_description": "A pint-sized chrome robot with a shiny silver chassis, bright blue LED eyes that glow gently, tiny round wheels that squeak softly, a thin antenna on top, and a small, flexible arm covered in green paint for planting seedlings. Its little speaker hums a cheerful tune as it moves.",
+    "scenes": [
+      {
+        "title": "The Curious Beginning",
+        "narration": "In the garden of Sparkle Park, the little robot named Sprout-3 watched children plant flowers and wondered what it could do for nature.",
+        "action": "Sprout-3 stands among rows of budding seedlings, its blue eyes scanning the green soil, a small pouch of seeds hanging from its belt."
+      },
+      {
+        "title": "The Learning Lesson",
+        "narration": "Eager to help, Sprout-3 practiced digging holes with its tiny tongs, learning to hold a seed gently and place it in the earth.",
+        "action": "The robot uses a small shovel to make a hole, drops a seed inside, and gently covers it with soil, then waters it with a tiny spray nozzle."
+      },
+      {
+        "title": "The Growing Garden",
+        "narration": "Days later, a sprig of green pushed through the soil, and Sprout-3 cheered as the plant grew taller, its mission fulfilled.",
+        "action": "A young sapling rises, its leaves unfurling, while Sprout-3 twirls its wheels in excitement, its blue LEDs flashing happily."
+      }
+    ]
+  },
+  "prompts": [
+    "watercolor style. A pint-sized chrome robot with a shiny silver chassis, bright blue LED eyes that glow gently, tiny round wheels that squeak softly, a thin antenna on top, and a small, flexible arm covered in green paint for planting seedlings. Its little speaker hums a cheerful tune as it moves.. Sprout-3 stands among rows of budding seedlings, its blue eyes scanning the green soil, a small pouch of seeds hanging from its belt.",
+    "watercolor style. A pint-sized chrome robot with a shiny silver chassis, bright blue LED eyes that glow gently, tiny round wheels that squeak softly, a thin antenna on top, and a small, flexible arm covered in green paint for planting seedlings. Its little speaker hums a cheerful tune as it moves.. The robot uses a small shovel to make a hole, drops a seed inside, and gently covers it with soil, then waters it with a tiny spray nozzle.",
+    "watercolor style. A pint-sized chrome robot with a shiny silver chassis, bright blue LED eyes that glow gently, tiny round wheels that squeak softly, a thin antenna on top, and a small, flexible arm covered in green paint for planting seedlings. Its little speaker hums a cheerful tune as it moves.. A young sapling rises, its leaves unfurling, while Sprout-3 twirls its wheels in excitement, its blue LEDs flashing happily."
+  ]
+}

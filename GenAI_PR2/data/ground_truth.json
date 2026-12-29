@@ -1,0 +1,29 @@
+{
+  "invoice1.png": {
+    "vendor": "Blue Kite Stationery",
+    "number": "BK-101",
+    "date": "2026-11-05",
+    "currency": "INR",
+    "subtotal": 690,
+    "tax": 124.2,
+    "total": 814.2
+  },
+  "invoice2.png": {
+    "vendor": "Green Leaf Cafe",
+    "number": "GL-552",
+    "date": "2026-11-18",
+    "currency": "INR",
+    "subtotal": 810,
+    "tax": 40.5,
+    "total": 850.5
+  },
+  "invoice3.png": {
+    "vendor": "Pixel Print Studio",
+    "number": "PP-009",
+    "date": "2026-12-02",
+    "currency": "USD",
+    "subtotal": 100,
+    "tax": 10.0,
+    "total": 110.0
+  }
+}

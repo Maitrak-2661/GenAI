@@ -1,0 +1,4 @@
+file,vendor,number,date,currency,subtotal,tax,total,needs_review
+invoice1.png,False,False,False,False,False,False,False,Rate limit reached. Wait a minute or switch provider.
+invoice2.png,False,False,False,False,False,False,False,Rate limit reached. Wait a minute or switch provider.
+invoice3.png,False,False,False,False,False,False,False,Rate limit reached. Wait a minute or switch provider.
